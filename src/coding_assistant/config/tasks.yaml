@@ -1,0 +1,15 @@
+code_generation_task:
+  description: >
+    Write python code to achieve this: {assignment}, Dont add comments in the code, your purpose its to generate the code only.
+  expected_output: >
+    A python file that includes the code itself,
+  agent: coder
+
+documentation_task:
+  description: >
+    Document the generated code and provide a detailed explanation of its functionality.
+  expected_output: >
+    A text file that includes the code documentation.
+  input:
+    - coding_task
+  agent: code_documentor
